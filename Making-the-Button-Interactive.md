@@ -96,3 +96,30 @@ function checkButtonVars() {
 ```
 
 Now, if we click both `Button1` AND `Button2` AN ODD NUMBER OF TIMES EACH, `"Hello World!!!"` is logged to the console.
+
+### Making It Even More Human-Readable
+
+The best way to make your code even more human-readable is to extract each and every thing that does a new action into small functions, as well as good variable and function names, with comments if all else fails.
+
+Here is our new implementation with more small functions:
+
+```javascript
+const { Button } = require("interact.web.htjs")
+let button1TurnedOn = false
+let button2TurnedOn = false
+createButtons()
+function createButtons() {
+  new Button(undefined, () => handleButtonClick(button1var), { pureText: true })
+  new Button(undefined, () => handleButtonClick(button2var), { pureText: true })
+}
+function handleButtonClick(buttonVar) {
+  toggle(buttonVar)
+  checkButtonVars()
+}
+function toggle(variable) {
+  variable = !variable
+}
+function checkButtonVars() {
+  if (button1var && button2var) console.log("Hello World!!!")
+}
+```
