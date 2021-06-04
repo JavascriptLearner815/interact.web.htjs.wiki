@@ -131,6 +131,10 @@ const { Button } = require("interact.web.htjs")
 let button1TurnedOn = false
 let button2TurnedOn = false
 createButtons()
+function createButtons() {...}
+function handleButtonClick(buttonVar) {...}
+function toggle(variable) {...}
+function checkButtonVars() {...}
 ```
 
 I don't care about the functions. And plus, if a function has an error, I can easily debug each and every one without the huge pain of testing a whole large function.
