@@ -123,3 +123,14 @@ function checkButtonVars() {
   if (button1var && button2var) console.log("Hello World!!!")
 }
 ```
+
+Now, when I read this code with the small functions collapsed, this is what I see:
+
+```javascript
+const { Button } = require("interact.web.htjs")
+let button1TurnedOn = false
+let button2TurnedOn = false
+createButtons()
+```
+
+I don't care about the functions. And plus, if a function has an error, I can easily debug each and every one without the huge pain of testing a whole large function.
